@@ -1,0 +1,129 @@
+Integrable reflection at logarithmic defects
+Numerical and finite-word checks | SymPy exact arithmetic | 48-digit working precision
+
+Appendix A | scalar Toda equations and folded tau polynomials
+A2 bilinear identities with S0 squared = 2(F0+G0) | exact
+folded A3 Toda equations | exact | running parameter | 1 - 15*epsilon/4 + 327*epsilon**2/32 + O(epsilon**3)
+
+Appendix B | eq:colourorientation | eq:orientationrank
+spectra | [1, 3] | generic ranks | 4 | 0
+eq:oddwordimages | eq:noncommutingtrace
+bond | positive word | equal cells | negative word | equal cells | positive trace | negative trace | difference
+1 | 1000010111 | (2, 1) | 0100010111 | (2, 2) | 0 | 0 | 0
+2 | 0001010111 | (1, 1) | 0100010111 | (2, 2) | 0 | 0 | 0
+3 | 0001010111 | (1, 1) | 0000110111 | (1, 1) | 0 | 0 | 0
+4 | 0011000111 | (1, 3) | 0010100111 | (1, 3) | 0 | 0 | 0
+5 | 0010001111 | (1, 2) | 0010100111 | (1, 3) | 0 | 0 | 0
+6 | 0010011011 | (1, 2) | 0010001111 | (1, 2) | 0 | 0 | 0
+7 | 0010011011 | (1, 2) | 0010011101 | (1, 2) | 0 | 0 | 0
+8 | 0010010111 | (1, 2) | 0010010111 | (1, 2) | 0 | 0 | 0
+9 | 1010010101 | (0, 2) | 1010010110 | (0, 2) | 322 | 213 | 109
+10 | 1010010110 | (0, 2) | 0110010110 | (0, 1) | 213 | 277 | -64
+total odd-charge trace | 45
+eq:spin32triples | eq:spin32odd
+1 | 01111000 | 10111000 | 0 | p0**2*p1*p2 | -p0**2*p1*p2
+2 | 11101000 | 10111000 | p0*p1*p2**2 | p0**2*p1*p2 | -p0*p1*p2*(p0 - p2)
+3 | 11101000 | 11110000 | p0*p1*p2**2 | 0 | p0*p1*p2**2
+4 | 11001100 | 11010100 | p0**2*p1**2 + p1**2*p2**2 | p0*p1**3 + p1*p2**3 | p1*(p0**2*p1 - p0*p1**2 + p1*p2**2 - p2**3)
+5 | 11010100 | 11010010 | p0*p1**3 + p1*p2**3 | p0**2*p1**2 + p1**2*p2**2 | -p1*(p0**2*p1 - p0*p1**2 + p1*p2**2 - p2**3)
+6 | 11011000 | 11011000 | p0*p1**2*p2 | p0*p1**2*p2 | 0
+7 | 01011010 | 01011001 | p0**2*p1**2 + p1**2*p2**2 | p0**3*p1 + p1**3*p2 | -p1*(p0**3 - p0**2*p1 + p1**2*p2 - p1*p2**2)
+8 | 01011001 | 10011001 | p0**3*p1 + p1**3*p2 | p0**2*p1**2 + p1**2*p2**2 | p1*(p0**3 - p0**2*p1 + p1**2*p2 - p1*p2**2)
+total odd-charge trace | -2*p0*p1*p2*(p0 - p2)
+
+Appendix C.1 | eq:numericalroots | eq:numericalbethetable
+(8, 4) | orbits | 10 | positive roots | 0.129472946374928733485189 | 0.525012102223666902940489
+energy | 11.3021868178743506125065 | second energy | 7.60387547160967650494441 | Bethe energy error | 0.0
+d | direct covering | factorized covering | absolute error
+0 | 0.209995950824744775031536 | 0.209995950824744775031536 | 4.2764e-50
+.2 | 0.347430962021014793914637 | 0.347430962021014793914637 | 4.2764e-50
+.5 | 1.21809083290965522476545 | 1.21809083290965522476545 | 3.4211e-49
+.8 | 3.49970675567092350341601 | 3.49970675567092350341601 | 3.4211e-49
+1 | 6.3727477949961413127462 | 6.3727477949961413127462 | 2.7369e-48
+(12, 6) | orbits | 80 | positive roots | 0.084694431996636530627463 | 0.282366724536491425980903 | 0.657299305961600973258218
+energy | 16.7747818348904118083013 | second energy | 14.141058651927041397382 | Bethe energy error | 1.0948e-47
+d | direct covering | factorized covering | absolute error
+0 | 0.0757288291970673806196545 | 0.0757288291970673806196545 | 4.2764e-50
+.5 | 1.50196995443287103683661 | 1.50196995443287103683661 | 1.0263e-48
+.8 | 7.27179442008366930115463 | 7.27179442008366930115463 | 2.7369e-48
+eq:fulltracenumeric | direct | cover 0 | cover 1 | factorized
+0.194786615743106630754434 | 0.0973933078715533153772171 | 0.0973933078715533153772171 | 0.194786615743106630754434
+absolute trace errors | 4.2764e-50 | 6.4146e-50
+
+Appendix C.2 | eq:noncommorbitmatrix | eq:unpairedpolymatrix | eq:unpairedroots
+orbit dimension | 22 | characteristic polynomial | z**12*(z**4 - 93*z**2 + 1501)*(z**6 - 45*z**4 + 621*z**2 - 2592)
+Hamiltonian and highest-weight product identities | exact
+energy | 6.61803398874989484820459 | positive odd charge | 8.49792808520097924161623
+monic Baxter coefficients, constant first | 0.0460042485937368560255734 | -0.328250524412907342106661 | 0.815983005625052575897707 | -1.31300209765162936842664 | 1.0
+rapidities | (0.201786696383637802648867 - 0.500000627189207094738168j) | (0.201786696383637802648867 + 0.500000627189207094738168j) | 0.234437566036966586495074 | 0.674991138847387176633836
+eq:unpairedexactoverlap | projector moments | 249438320640 | 3453373440 | squared amplitude | 226800/1501 - 14256*sqrt(5)/1501
+eq:noncommnumeric | epsilon | direct | closed | closed minus ordered | unpaired magnitude
+0 | 4.26608611049023586651017 | 4.26608611049023586651017 | 0.0 | 1.63511835708820335248178e-47
+1/4 | 4.30490811678201467534718 | 4.30490811678201467534718 | -0.00298146064722409301636953 | 0.712230857568203617603431
+1/2 | 4.42174034659485110185822 | 4.42174034659485110185822 | -0.0119258425888963720654781 | 2.84892343027281447041372
+1 | 4.89456242990869680790236 | 4.89456242990869680790236 | -0.0477033703555854882619125 | 11.3956937210912578816549
+eq:splitfour | common and complementary colour traces | 7 | 15 | combined | 22 | direct in units of C4/(r^4) | 11*sqrt(3)/3
+
+Appendices A and C.2 | eq:polecheck | eq:unpairedradialtable
+y | relative commutator | y^3 relative commutator | y^6 unpaired amplitude
+10 | 0.0011223762115154009345227 | 1.1223762115154009345227 | 0.47189220261375822991703
+100 | 0.00000156294706370754839024832 | 1.56294706370754839024832 | 2.71709039530032498867648
+10000 | 1.62435700310619623452629e-12 | 1.62435700310619623452629 | 3.33652457721357637655547
+y -> infinity | scaled relative commutator | 1.62499323656507634485491 | scaled unpaired amplitude | 3.34350036024122082268288
+
+Appendix C.3 | eq:halfcheckmain | eq:halfcheckmatrix | eq:halfcheckgaudin
+Hamiltonian | Matrix([[12, -2], [-8, 8]]) | Gram | Matrix([[32, 8], [8, 12]])
+unnormalized field traces, p=1 | 1/2 | 0
+Gaudin ratio | 4/5
+mode | 1 | energy | 10 - 2*sqrt(5) | 5.52786404500042060718165 | wave norm squared | 40*sqrt(5) + 120 | direct and nested in units of C4 S/(r^4) | 0.138196601125010515179541
+mode | 2 | energy | 2*sqrt(5) + 10 | 14.4721359549995793928183 | wave norm squared | 120 - 40*sqrt(5) | direct and nested in units of C4 S/(r^4) | 0.361803398874989484820459
+
+Appendix C.4 | eq:spin32directfour | eq:spin32numerics
+L | M | rho | direct trace | Baxter product | absolute error
+4 | 2 | 1.0 | 0.288675134594812882254574 | 0.288675134594812882254574 | 0.0
+6 | 2 | 1.0 | 0.221558428612094395319451 | 0.221558428612094395319451 | 4.2764e-50
+8 | 2 | 2.0 | 7.88946713492072595997149 | 7.88946713492072595997149 | 1.3685e-48
+8 | 4 | 1.0 | 0.0225146635512434927330581 | 0.0225146635512434927330581 | 2.6728e-51
+8 | 4 | 1.1547005383792515290183 | 0.0225053348125831400530471 | 0.0225053348125831400530471 | 2.4055e-50
+8 | 4 | 2.0 | 5.31380298025620858721157 | 5.31380298025620858721157 | 2.7369e-48
+
+Appendix E | eq:oddorbitpatterns | eq:oddhamiltonianrows | eq:oddchargeentries
+pattern | 001122 | reversal relabelings | (0, 2, 1) | (1, 0, 2) | (2, 1, 0)
+pattern | 001212 | reversal relabelings | (0, 2, 1)
+pattern | 001221 | reversal relabelings | (0, 1, 2) | (2, 1, 0)
+pattern | 010212 | reversal relabelings | (0, 1, 2) | (2, 1, 0)
+pattern | 012012 | reversal relabelings | (0, 2, 1) | (1, 0, 2) | (2, 1, 0)
+signed orbit sizes | 96 | 288
+001212 | (1, 3) | (2, 0) | (2, 0) | (2, 0) | (2, 0) | (2, 0)
+020233 | (0, 2) | (0, 2) | (0, 2) | (0, 2) | (1, 3) | (0, 2)
+odd Hamiltonian | Matrix([[11, 3], [1, 13]])
+000011 | (0, 0, 8, 0, 0, 8) | (0, 0, 0, 2, 0, 0) | (0, 0, 0, 0, 0, 0)
+000022 | (0, 0, -2, 0, 0, -2) | (0, 0, -2, 0, 0, 0) | (0, 0, 0, 0, 0, 0)
+000202 | (2, 1, 0, 0, 0, 1) | (1, 0, 0, 0, 0, 1) | (0, 0, 0, 1, 1, 0)
+001001 | (-8, 0, -8, -8, 0, -8) | (0, 0, 0, -2, 0, 0) | (0, 0, 0, 0, 0, 0)
+001122 | (0, 0, 2, 4, 4, 2) | (0, 0, 2, 4, 0, 0) | (0, 2, 0, 0, 0, 0)
+001212 | (3, 4, 0, 0, 0, -3) | (3, 4, 0, 0, 0, -3) | (0, 0, 0, 1, -1, 0)
+001221 | (0, 0, -4, -4, 0, 0) | (0, 0, 0, -4, 0, 0) | (0, -2, 0, 0, 0, 0)
+002112 | (-2, 0, -2, -2, 0, -2) | (0, 0, -2, 0, 0, 0) | (0, 0, 0, 0, 0, 0)
+002233 | (0, 0, -2, -2, 0, 0) | (0, 0, -6, 0, 0, 0) | (0, 2, 0, 0, 0, 0)
+002332 | (0, 0, 2, 2, 0, 0) | (0, 0, 6, 0, 0, 0) | (0, 0, 0, 0, 0, 0)
+010122 | (0, 0, -4, 0, 0, -4) | (0, 0, 0, 0, -4, 0) | (0, 0, 0, 0, 0, 0)
+010212 | (-4, 0, 0, 0, 0, 0) | (-2, 0, 0, 0, 0, 0) | (0, 0, 0, 0, 2, 0)
+012102 | (0, 4, 0, 0, 4, 0) | (0, 0, 0, 0, 0, 2) | (0, 0, 0, -2, 0, 0)
+020222 | (0, 0, -1, -2, -1, 0) | (-1, 0, 0, 0, 0, -1) | (0, 0, 0, -1, -1, 0)
+020323 | (0, 0, 0, -4, 0, 0) | (0, 0, 0, 0, 0, -6) | (0, 0, 0, -2, 0, 0)
+022022 | (0, 0, 4, 0, 0, 4) | (2, 0, 0, 0, 0, 0) | (0, -2, 0, 0, 2, 0)
+023032 | (0, 0, 4, 0, 0, 4) | (6, 0, 0, 0, 0, 0) | (0, 0, 0, 0, 2, 0)
+eq:oddzeroproduct | ('002002', -2) | ('002222', 2) | ('002323', 4) | ('020233', -4) | ('022033', -2) | ('222233', -2) | ('223223', 2) | ('223344', -4) | ('223443', 4)
+eq:oddchargeproduct | -448 | -48
+eq:oddvectors | eq:oddtraceoverlap
+energy | 10 | odd projector (U,V) | (-3/2, 1/2) | squared norm | 288 | squared charge | 400 | unit trace | 3/5
+energy | 14 | odd projector (U,V) | (-1/2, -1/2) | squared norm | 96 | squared charge | 592 | unit trace | sqrt(111)/37
+Appendix B and Appendix E | eq:scalarodd | eq:generalspinpole | eq:signedorbittraces
+spin | 0 | two active representatives and spectator representative | 0 | 0 | 0 | obstruction sum | 0 | signed orbit insertion | 0
+spin | 1/2 | two active representatives and spectator representative | 0 | 0 | 0 | obstruction sum | 0 | signed orbit insertion | 0
+spin | 1 | two active representatives and spectator representative | 2 | 2 | 0 | obstruction sum | 4 | signed orbit insertion | 192
+spin | 3/2 | two active representatives and spectator representative | 12 | 12 | 0 | obstruction sum | 24 | signed orbit insertion | 1152
+spin | 2 | two active representatives and spectator representative | 42 | 42 | 0 | obstruction sum | 84 | signed orbit insertion | 4032
+
+All exact identities and numerical assertions passed.
